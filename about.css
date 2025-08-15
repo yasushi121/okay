@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background-color: #1c1b1b;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+}
+
+header h2 {
+    margin: 0;
+    font-size: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.about {
+    background-color: #4b4343;
+    margin: 40px 30px;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    border-radius: 4px;
+}
+
+.about img {
+    width: 200px;
+    height: auto;
+    border-radius: 4px;
+    margin-right: 20px;
+}
+
+.about h2 {
+    margin: 0 0 10px 0;
+    font-size: 25px;
+    color: whitesmoke;
+}
+
+.about p {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #e0e0e0;
+}

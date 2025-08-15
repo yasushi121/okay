@@ -1,0 +1,48 @@
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background-color: #1c1b1b;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: #1c1b1b;
+}
+
+header h2 {
+    margin: 0;
+    font-size: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.project-page {
+    text-align: center;
+    padding: 20px;
+}
+
+.project-page h1 {
+    margin-bottom: 20px;
+}
+
+.project-page img {
+    max-width: 90%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}

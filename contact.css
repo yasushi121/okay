@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background-color: #1c1b1b;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: #1c1b1b;
+}
+
+header h2 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.logo {
+    font-size: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.contact-section {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.contact-box {
+    background-color: #2a2525;
+    padding: 30px;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+.row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input, textarea {
+    background-color: #8e7777;
+    border: none;
+    padding: 8px;
+    color: white;
+    font-size: 14px;
+}
+
+input::placeholder,textarea::placeholder {
+    color: white;
+    opacity: 1;
+}
+
+textarea {
+    height: 120px;
+    resize: none;
+}
